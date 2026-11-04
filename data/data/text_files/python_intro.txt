@@ -1,0 +1,1 @@
+This is a sample text file for testing purposes. It contains multiple lines of text to simulate a real document. The purpose of this file is to test the functionality of reading and processing text files in our application. 
