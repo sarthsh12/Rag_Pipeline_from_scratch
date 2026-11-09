@@ -14,3 +14,6 @@ wheels/
 
 # Generated vector database (rebuild by running the notebook)
 data/vector_store/
+
+# Secrets
+.env
